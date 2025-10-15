@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fierce-aarav-1e1f0b0e4a-srv
+spec:
+  selector:
+    app: fierce-aarav-1e1f0b0e4a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
